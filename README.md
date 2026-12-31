@@ -2,7 +2,7 @@
 
 Four source-reviewed candidates for planning consistent characters, portrait motion, anime animation, and super-resolution. This is a local-only planning and QA reference, not an inference pipeline.
 
-[日本語](README.ja.md) · [Pinned sources and rights notes](docs/SOURCES.md) · [Visual QA and experiment protocol](docs/QA.md)
+[日本語](README.ja.md) · [Pinned sources and rights notes](docs/SOURCES.md) · [Visual QA and experiment protocol](docs/QA.md) · [2D and 3D avatar workflow (supplement)](docs/AVATAR_WORKFLOW.md)
 
 ```mermaid
 flowchart LR

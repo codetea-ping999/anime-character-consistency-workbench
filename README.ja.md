@@ -2,7 +2,7 @@
 
 キャラクターの一貫性、顔の動き、アニメ動画生成・補間、超解像を用途ごとに比較する4候補の集約キットです。推論エンジン本体ではなく、導入判断と検証のための資料・CLIです。
 
-[English](README.md) ・ [固定SHA・用途・ライセンス](docs/SOURCES.md) ・ [品質評価基準](docs/QA.md)
+[English](README.md) ・ [固定SHA・用途・ライセンス](docs/SOURCES.md) ・ [品質評価基準](docs/QA.md) ・ [2D・3Dアバター制作（補足）](docs/AVATAR_WORKFLOW.md)
 
 ```mermaid
 flowchart LR
